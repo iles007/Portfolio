@@ -21,7 +21,8 @@
   --gap: 8px;
   --side: clamp(20px, 2.8vw, 40px);
   --frame: clamp(8px, 0.85vw, 12px);
-  --radius: clamp(24px, 2vw, 28px);
+  --radius: clamp(32px, 4.45vw, 64px);
+  --radius-screen: clamp(24px, 2.8vw, 40px);
 }
 
 @view-transition { navigation: auto; }
@@ -76,8 +77,9 @@ a:focus-visible, button:focus-visible, .phones:focus-visible { outline: 3px soli
 .nav a[aria-current] { background: var(--edge); }
 .header__name {
   justify-self: start; display: flex; align-items: center; min-height: 44px;
-  font-size: clamp(15px, 1.25vw, 18px); font-weight: 500; text-decoration: none; white-space: nowrap;
+  font-size: clamp(15px, 2.22vw, 32px); font-weight: 500; text-decoration: none; white-space: nowrap;
 }
+@media (min-width: 761px) { .header__name { font-weight: 900; } }
 
 /* ---------- Первый экран ----------
    Поле 1440 × 926, на телефоне 390 × 734. --k переводит точки поля в пиксели. */
@@ -144,7 +146,7 @@ a:focus-visible, button:focus-visible, .phones:focus-visible { outline: 3px soli
 .card:last-child .cover { aspect-ratio: 1416 / 764; }
 .card__info {
   position: absolute; inset: auto 10px 10px; display: flex; flex-direction: column; align-items: center;
-  padding: 30px 30px 28px; border-radius: 18px; background: var(--bg); text-align: center;
+  padding: 30px 30px 28px; border-radius: calc(var(--radius) - 10px); background: var(--bg); text-align: center;
   transform: translateY(calc(100% + 14px)); transition: transform 0.4s cubic-bezier(0.2, 0.8, 0.2, 1);
 }
 .card:hover .card__info, .card:focus-visible .card__info { transform: none; }
@@ -175,23 +177,22 @@ a:focus-visible, button:focus-visible, .phones:focus-visible { outline: 3px soli
 .stats dd { margin-top: 6px; color: var(--soft); font-size: clamp(17px, 1.4vw, 20px); line-height: 1.45; }
 
 .media { max-width: 1440px; margin: 0 auto; padding: clamp(28px, 3.9vw, 56px) var(--frame) 0; }
-.shotframe { width: 100%; max-width: 1252px; height: auto; margin: 0 auto; border-radius: clamp(14px, 1.95vw, 28px); }
+.shotframe { width: 100%; max-width: 1252px; height: auto; margin: 0 auto; border-radius: var(--radius); }
 .shotframe--home { aspect-ratio: 1360 / 792; object-fit: cover; object-position: 50% 0; }
 .pair { display: grid; grid-template-columns: 1fr 1fr; gap: var(--gap); max-width: 1252px; margin: var(--gap) auto 0; }
-.pair .shotframe { border-radius: clamp(14px, 1.4vw, 20px); }
 
 .phones {
   display: flex; justify-content: center; gap: clamp(20px, 4.2vw, 60px);
   padding: clamp(28px, 5.5vw, 80px) clamp(20px, 2.8vw, 40px); border-radius: var(--radius); background: var(--c);
 }
-.phones img { flex: 0 1 320px; min-width: 0; width: 100%; height: auto; aspect-ratio: 320 / 693; object-fit: cover; object-position: 50% 0; border-radius: 10.5% / 4.85%; }
+.phones img { flex: 0 1 320px; min-width: 0; width: 100%; height: auto; aspect-ratio: 320 / 693; object-fit: cover; object-position: 50% 0; border-radius: var(--radius-screen); }
 .phones--four { gap: clamp(14px, 2.2vw, 32px); }
 .phones--four img { flex-basis: 284px; }
 
 .film { display: flex; align-items: center; justify-content: center; gap: clamp(40px, 8.3vw, 120px); padding: clamp(28px, 5.5vw, 80px) clamp(20px, 2.8vw, 40px); border-radius: var(--radius); background: var(--c); }
 .film__player { position: relative; flex: none; width: clamp(250px, 23vw, 330px); }
-.film video { width: 100%; height: auto; aspect-ratio: 720 / 1560; object-fit: cover; border-radius: 10.5% / 4.85%; background: #0f1015; }
-.film__toggle { position: absolute; inset: 0; display: grid; place-items: center; width: 100%; padding: 0; border: 0; border-radius: 10.5% / 4.85%; background: none; color: var(--bg); cursor: pointer; }
+.film video { width: 100%; height: auto; aspect-ratio: 720 / 1560; object-fit: cover; border-radius: var(--radius-screen); background: #0f1015; }
+.film__toggle { position: absolute; inset: 0; display: grid; place-items: center; width: 100%; padding: 0; border: 0; border-radius: var(--radius-screen); background: none; color: var(--bg); cursor: pointer; }
 .film__toggle[hidden] { display: none; }
 .film__toggle span { display: grid; place-items: center; width: 72px; height: 72px; border-radius: 50%; background: #fff; box-shadow: 0 10px 30px rgb(0 0 0 / 0.3); opacity: 0; transition: opacity 0.2s; }
 .film__toggle[data-paused] span { opacity: 1; }
@@ -313,7 +314,7 @@ a:focus-visible, button:focus-visible, .phones:focus-visible { outline: 3px soli
 
 /* На сенсорных экранах навести нельзя, поэтому подпись видна сразу */
 @media (hover: none), (max-width: 760px) {
-  .card__info { inset: auto 8px 8px; display: grid; grid-template-columns: 1fr 44px; align-items: center; gap: 4px 14px; padding: 16px; text-align: left; transform: none; }
+  .card__info { inset: auto 8px 8px; display: grid; grid-template-columns: 1fr 44px; align-items: center; gap: 4px 14px; padding: 16px; border-radius: 18px; text-align: left; transform: none; }
   .card h3 { font-size: 19px; line-height: 25px; text-wrap: wrap; }
   .card p { margin: 0; font-size: 15px; line-height: 21px; grid-column: 1; }
   .card__more { grid-area: 1 / 2 / 3; justify-content: center; width: 44px; margin: 0; padding: 0; font-size: 0; }
