@@ -107,8 +107,7 @@ a:focus-visible, button:focus-visible, .phones:focus-visible { outline: 3px soli
 .hero__edge { z-index: 9; left: 0; bottom: calc(-10 * var(--k)); width: 100%; height: calc(134 * var(--k)); }
 .hero__text { position: absolute; z-index: 11; left: 50%; top: calc(306 * var(--k)); width: max-content; max-width: 100%; transform: translateX(-50%); text-align: center; }
 .hero h1 { font-size: calc(92 * var(--k)); line-height: 1; white-space: nowrap; }
-.hero__short { display: none; }
-.hero p { margin: calc(20 * var(--k)) 0 calc(30 * var(--k)); font-size: max(17px, 25 * var(--k)); line-height: 1.36; }
+.hero p { margin: calc(20 * var(--k)) 0 calc(30 * var(--k)); font-size: max(17px, 25 * var(--k)); line-height: 1.36; text-wrap: balance; }
 
 /* Появление волной (wave.js): на главной за именем, в кейсе на обложке.
    Если скрипт не сработал, всё покажется само через 5 секунд. */
@@ -281,8 +280,6 @@ a:focus-visible, button:focus-visible, .phones:focus-visible { outline: 3px soli
   .hero h1 { font-size: calc(56 * var(--k)); line-height: 0.97; }
   .hero h1 span { display: block; }
   .hero p { margin: 14px 0 20px; font-size: 17px; line-height: 24px; }
-  .hero__long { display: none; }
-  .hero__short { display: inline; }
 
   .works__grid { grid-template-columns: 1fr; }
   .card .cover, .card:last-child .cover { aspect-ratio: 374 / 470; }
