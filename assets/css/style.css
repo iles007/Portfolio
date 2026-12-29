@@ -110,10 +110,13 @@ a:focus-visible, button:focus-visible, .phones:focus-visible { outline: 3px soli
 .hero__short { display: none; }
 .hero p { margin: calc(20 * var(--k)) 0 calc(30 * var(--k)); font-size: max(17px, 25 * var(--k)); line-height: 1.36; }
 
-@media (prefers-reduced-motion: no-preference) {
-  .fan { animation: fan-in 0.9s cubic-bezier(0.2, 0.8, 0.2, 1) backwards; animation-delay: calc(var(--i) * 70ms); }
-  @keyframes fan-in { from { opacity: 0; transform: translate(var(--dx), var(--dy)) rotate(0deg) scale(0.86); } }
-}
+/* Появление волной (wave.js): на главной за именем, в кейсе на обложке.
+   Если скрипт не сработал, всё покажется само через 5 секунд. */
+.wave__canvas { position: absolute; z-index: 5; top: 0; left: 0; width: 100%; max-width: none; pointer-events: none; }
+.wave .fan, .wave .hero__dust, .wave .hero__edge, .wave .case__cover .cover { opacity: 0; animation: appear 0.4s 5s forwards; }
+.wave .hero__text, .wave .case__head { animation: name-in 0.7s cubic-bezier(0.2, 0.8, 0.2, 1) backwards; }
+@keyframes appear { to { opacity: 1; } }
+@keyframes name-in { from { opacity: 0; filter: blur(10px); scale: 0.92; } }
 
 /* ---------- Обложки ----------
    Рисуются в поле 704 × 764, масштаб --u зависит от размера самой обложки. */
@@ -153,7 +156,7 @@ a:focus-visible, button:focus-visible, .phones:focus-visible { outline: 3px soli
 /* ---------- Страница работы ---------- */
 
 .case { padding-top: clamp(82px, 7.3vw, 104px); }
-.case__cover { max-width: 1920px; margin: 0 auto; padding: 0 var(--frame); }
+.case__cover { position: relative; max-width: 1920px; margin: 0 auto; padding: 0 var(--frame); }
 .case__cover .cover { aspect-ratio: 1416 / 720; max-height: 860px; width: 100%; }
 .case__head, .block { max-width: 1280px; margin: 0 auto; padding-inline: var(--side); }
 .case__head { padding-top: clamp(30px, 4.5vw, 64px); }

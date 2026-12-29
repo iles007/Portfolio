@@ -8,7 +8,7 @@
 - `finansapp/`, `renessans/`, `design-system/`, `laundry/`, `fitness/` – страницы работ
 - `about/` – «Обо мне»
 - `404.html` – страница для неверных адресов
-- `assets/css/style.css` – все стили, `assets/js/main.js` – видео и движение на первом экране
+- `assets/css/style.css` – все стили, `assets/js/main.js` – видео и размытый след за курсором, `assets/js/wave.js` – появление волной
 - `assets/img/`, `assets/video/`, `assets/fonts/` – картинки, запись экрана и шрифт Geist (лицензия OFL)
 
 ## Посмотреть у себя
