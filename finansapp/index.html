@@ -17,9 +17,9 @@
   <link rel="icon" href="../favicon.svg" type="image/svg+xml">
   <link rel="preload" href="../assets/fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
   <script>if (!matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('wave')</script>
-  <link rel="stylesheet" href="../assets/css/style.css?v=4">
-  <script type="module" src="../assets/js/main.js?v=4"></script>
-  <script type="module" src="../assets/js/wave.js?v=4"></script>
+  <link rel="stylesheet" href="../assets/css/style.css?v=5">
+  <script type="module" src="../assets/js/main.js?v=5"></script>
+  <script type="module" src="../assets/js/wave.js?v=5"></script>
 </head>
 <body>
 <a class="skip" href="#main">К содержанию</a>
@@ -37,9 +37,9 @@
   <div class="case__cover">
     <div class="cover" style="--c: #0f3d25">
       <div class="scene">
-        <img src="../assets/img/finansapp-analytics.webp" width="640" height="1387" alt="" class="shot" style="--x: -30; --y: 210; --w: 250; --r: -8deg">
-        <img src="../assets/img/finansapp-broker.webp" width="640" height="1387" alt="" class="shot" style="--x: 486; --y: 190; --w: 250; --r: 8deg">
-        <img src="../assets/img/finansapp-home.webp" width="640" height="1387" alt="" class="shot" style="--x: 208; --y: 80; --w: 290">
+        <img src="../assets/img/finansapp-analytics-dark.webp" width="640" height="1387" alt="" class="shot" style="--x: -30; --y: 210; --w: 250; --r: -8deg">
+        <img src="../assets/img/finansapp-broker-dark.webp" width="640" height="1387" alt="" class="shot" style="--x: 486; --y: 190; --w: 250; --r: 8deg">
+        <img src="../assets/img/finansapp-home-dark.webp" width="640" height="1387" alt="" class="shot" style="--x: 208; --y: 80; --w: 290">
       </div>
     </div>
   </div>
@@ -65,7 +65,7 @@
   <div class="media">
     <div class="film" style="--c: #0f3d25">
       <div class="film__player">
-        <video src="../assets/video/finansapp.mp4" poster="../assets/img/finansapp-home.webp" width="720" height="1560" aria-label="Запись экрана FinansApp" muted loop playsinline controls preload="none"></video>
+        <video src="../assets/video/finansapp-dark.mp4" poster="../assets/img/finansapp-home-dark.webp" width="720" height="1560" aria-label="Запись экрана FinansApp" muted loop playsinline controls preload="none"></video>
         <button class="film__toggle" type="button" aria-label="Включить видео" hidden><span><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span></button>
       </div>
       <ul>
@@ -82,6 +82,32 @@
   </div>
 
   <section class="block">
+    <h2>Анимации</h2>
+    <div class="block__body">
+      <p>Движение показывает, что&nbsp;произошло: после записи расхода баланс сразу пересчитывается, а&nbsp;скрытые суммы рассыпаются на&nbsp;точки.</p>
+    </div>
+  </section>
+
+  <div class="media">
+    <div class="duo">
+      <figure>
+        <div class="film__player film__player--tile">
+          <video src="../assets/video/finansapp-expense.mp4" poster="../assets/img/finansapp-expense-poster.webp" width="1080" height="1200" aria-label="Анимация: запись расхода" muted loop playsinline controls preload="none"></video>
+          <button class="film__toggle" type="button" aria-label="Включить видео" hidden><span><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span></button>
+        </div>
+        <figcaption>Запись расхода</figcaption>
+      </figure>
+      <figure>
+        <div class="film__player film__player--tile">
+          <video src="../assets/video/finansapp-hide.mp4" poster="../assets/img/finansapp-hide-poster.webp" width="1080" height="1200" aria-label="Анимация: суммы скрываются и появляются" muted loop playsinline controls preload="none"></video>
+          <button class="film__toggle" type="button" aria-label="Включить видео" hidden><span><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span></button>
+        </div>
+        <figcaption>Скрытие сумм</figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <section class="block">
     <h2>Главная</h2>
     <div class="block__body">
       <p>Сверху баланс и&nbsp;дневной бюджет, ниже расходы по&nbsp;категориям, проекты и&nbsp;цели. Доход или расход записывают двумя большими кнопками внизу.</p>
@@ -90,9 +116,9 @@
 
   <div class="media">
     <div class="phones" style="--c: #232427" tabindex="0" role="region" aria-label="Экраны приложения">
-      <img src="../assets/img/finansapp-home.webp" width="640" height="1387" alt="Главная: баланс и расходы за месяц" loading="lazy" decoding="async">
-      <img src="../assets/img/finansapp-plan.webp" width="640" height="1387" alt="План, факт и цели" loading="lazy" decoding="async">
-      <img src="../assets/img/finansapp-accounts.webp" width="640" height="1387" alt="Список счетов" loading="lazy" decoding="async">
+      <img src="../assets/img/finansapp-home-dark.webp" width="640" height="1387" alt="Главная: баланс и расходы за месяц" loading="lazy" decoding="async">
+      <img src="../assets/img/finansapp-plan-dark.webp" width="640" height="1387" alt="План, факт и цели" loading="lazy" decoding="async">
+      <img src="../assets/img/finansapp-accounts-dark.webp" width="640" height="1387" alt="Список счетов" loading="lazy" decoding="async">
     </div>
   </div>
 
@@ -105,9 +131,9 @@
 
   <div class="media">
     <div class="phones" style="--c: #232427" tabindex="0" role="region" aria-label="Экраны приложения">
-      <img src="../assets/img/finansapp-analytics.webp" width="640" height="1387" alt="Анализ: структура расходов" loading="lazy" decoding="async">
-      <img src="../assets/img/finansapp-card.webp" width="640" height="1387" alt="Операции по карте" loading="lazy" decoding="async">
-      <img src="../assets/img/finansapp-broker.webp" width="640" height="1387" alt="Брокерский счёт" loading="lazy" decoding="async">
+      <img src="../assets/img/finansapp-analytics-dark.webp" width="640" height="1387" alt="Анализ: структура расходов" loading="lazy" decoding="async">
+      <img src="../assets/img/finansapp-card-dark.webp" width="640" height="1387" alt="Операции по карте" loading="lazy" decoding="async">
+      <img src="../assets/img/finansapp-broker-dark.webp" width="640" height="1387" alt="Брокерский счёт" loading="lazy" decoding="async">
     </div>
   </div>
 
