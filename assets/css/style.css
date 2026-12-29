@@ -64,7 +64,7 @@ a:focus-visible, button:focus-visible, .phones:focus-visible { outline: 3px soli
 }
 .header__tg, .nav { background: var(--surface); box-shadow: 0 0 0 1px var(--edge), 0 14px 40px rgb(0 0 0 / 0.5); }
 .header__tg {
-  justify-self: start; display: grid; place-items: center;
+  justify-self: end; display: grid; place-items: center;
   width: clamp(44px, 3.7vw, 52px); aspect-ratio: 1; border-radius: 50%; transition: background-color 0.2s;
 }
 .nav { display: flex; padding: 4px; border-radius: 26px; }
@@ -75,7 +75,7 @@ a:focus-visible, button:focus-visible, .phones:focus-visible { outline: 3px soli
 .header__tg:hover, .nav a:hover { background: var(--surface-hover); }
 .nav a[aria-current] { background: var(--edge); }
 .header__name {
-  justify-self: end; display: flex; align-items: center; min-height: 44px;
+  justify-self: start; display: flex; align-items: center; min-height: 44px;
   font-size: clamp(15px, 1.25vw, 18px); font-weight: 500; text-decoration: none; white-space: nowrap;
 }
 
@@ -193,6 +193,9 @@ a:focus-visible, button:focus-visible, .phones:focus-visible { outline: 3px soli
 .film__toggle[hidden] { display: none; }
 .film__toggle span { display: grid; place-items: center; width: 72px; height: 72px; border-radius: 50%; background: #fff; box-shadow: 0 10px 30px rgb(0 0 0 / 0.3); opacity: 0; transition: opacity 0.2s; }
 .film__toggle[data-paused] span { opacity: 1; }
+.film__player--wide { width: 100%; overflow: hidden; border-radius: var(--radius); background: #300662; }
+.film__player--wide video { width: 100%; aspect-ratio: 16 / 9; }
+.film__player--wide .film__toggle { border-radius: var(--radius); }
 .film ul { flex: 0 1 520px; font-size: clamp(18px, 1.8vw, 26px); line-height: 1.4; }
 .film li { padding: clamp(11px, 1.05vw, 15px) 0; border-top: 1px solid rgb(255 255 255 / 0.2); }
 
@@ -254,7 +257,9 @@ a:focus-visible, button:focus-visible, .phones:focus-visible { outline: 3px soli
 }
 
 @media (max-width: 760px) {
+  .header { grid-template-columns: repeat(3, auto); justify-content: space-between; }
   .nav { padding: 0; }
+  .film__player--wide .film__toggle span { width: 56px; height: 56px; }
   .nav a { padding: 0 12px; font-size: 15px; }
   .nav__extra { display: none !important; }
 
