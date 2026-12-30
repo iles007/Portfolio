@@ -3,13 +3,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Прачечные в Баку. Илья Шаронов</title>
-  <meta name="description" content="Мини-приложение для сети прачечных в Баку: заказ стирки, оплата, курьер и админ-панель.">
+  <title data-en="Laundries in Baku. Ilya Sharonov">Прачечные в Баку. Илья Шаронов</title>
+  <meta name="description" content="Мини-приложение для сети прачечных в Баку: заказ стирки, оплата, курьер и админ-панель." data-en-content="Mini app for a laundry chain in Baku: ordering, payment, courier and admin panel.">
   <link rel="canonical" href="https://iles007.github.io/Portfolio/laundry/">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="ru_RU">
-  <meta property="og:title" content="Прачечные в Баку. Илья Шаронов">
-  <meta property="og:description" content="Мини-приложение для сети прачечных в Баку: заказ стирки, оплата, курьер и админ-панель.">
+  <meta property="og:title" content="Прачечные в Баку. Илья Шаронов" data-en-content="Laundries in Baku. Ilya Sharonov">
+  <meta property="og:description" content="Мини-приложение для сети прачечных в Баку: заказ стирки, оплата, курьер и админ-панель." data-en-content="Mini app for a laundry chain in Baku: ordering, payment, courier and admin panel.">
   <meta property="og:url" content="https://iles007.github.io/Portfolio/laundry/">
   <meta property="og:image" content="https://iles007.github.io/Portfolio/assets/img/og.jpg">
   <meta name="twitter:card" content="summary_large_image">
@@ -17,20 +17,28 @@
   <link rel="icon" href="../favicon.svg" type="image/svg+xml">
   <link rel="preload" href="../assets/fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
   <script>if (!matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('wave')</script>
-  <link rel="stylesheet" href="../assets/css/style.css?v=7">
-  <script type="module" src="../assets/js/main.js?v=7"></script>
-  <script type="module" src="../assets/js/wave.js?v=7"></script>
+  <script>try{if((new URLSearchParams(location.search).get('lang')||localStorage.getItem('lang'))==='en'){const c=document.documentElement.classList;c.add('lang-wait');setTimeout(()=>c.remove('lang-wait'),2000)}}catch{}</script>
+  <link rel="stylesheet" href="../assets/css/style.css?v=8">
+  <script type="module" src="../assets/js/lang.js?v=8"></script>
+  <script type="module" src="../assets/js/main.js?v=8"></script>
+  <script type="module" src="../assets/js/wave.js?v=8"></script>
 </head>
 <body>
-<a class="skip" href="#main">К содержанию</a>
+<a class="skip" href="#main" data-en="Skip to content">К содержанию</a>
 <header class="header">
-  <a class="header__name" href="../">Шаронов Илья</a>
-  <nav class="nav" aria-label="Разделы">
-    <a href="../#raboty">Работы</a>
-    <a href="../about/">Обо мне</a>
-    <a href="#kontakty" class="nav__extra">Контакты</a>
+  <a class="header__name" href="../" data-en="Ilya Sharonov">Шаронов Илья</a>
+  <nav class="nav" aria-label="Разделы" data-en-aria-label="Sections">
+    <a href="../#raboty" data-en="Work">Работы</a>
+    <a href="../about/" data-en="About">Обо мне</a>
+    <a href="#kontakty" class="nav__extra" data-en="Contact">Контакты</a>
   </nav>
-  <a class="header__tg" href="https://t.me/jf_off" aria-label="Написать в Телеграм"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M21.6 3.2 2.9 10.4c-1.2.5-1.2 1.2-.2 1.5l4.8 1.5 1.8 5.6c.2.6.1.9.8.9.5 0 .7-.2 1-.5l2.3-2.3 4.8 3.6c.9.5 1.5.2 1.7-.8l3.1-14.9c.3-1.3-.5-1.9-1.4-1.8ZM8.6 13.1l9.3-5.9c.5-.3.9-.1.5.2l-7.7 7-.3 3.3-1.8-4.6Z"></path></svg></a>
+  <div class="header__end">
+    <div class="lang" role="group" aria-label="Язык" data-en-aria-label="Language" hidden>
+      <button type="button" lang="ru" data-lang="ru" aria-pressed="true" aria-label="Русский">RU</button>
+      <button type="button" lang="en" data-lang="en" aria-pressed="false" aria-label="English">EN</button>
+    </div>
+    <a class="header__tg" href="https://t.me/jf_off" aria-label="Написать в Телеграм" data-en-aria-label="Message me on Telegram"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M21.6 3.2 2.9 10.4c-1.2.5-1.2 1.2-.2 1.5l4.8 1.5 1.8 5.6c.2.6.1.9.8.9.5 0 .7-.2 1-.5l2.3-2.3 4.8 3.6c.9.5 1.5.2 1.7-.8l3.1-14.9c.3-1.3-.5-1.9-1.4-1.8ZM8.6 13.1l9.3-5.9c.5-.3.9-.1.5.2l-7.7 7-.3 3.3-1.8-4.6Z"></path></svg></a>
+  </div>
 </header>
 
 <main class="case" id="main">
@@ -44,67 +52,67 @@
     </div>
   </div>
   <div class="case__head">
-    <h1>Прачечные в&nbsp;Баку</h1>
-    <p class="case__lead">Заказ стирки с&nbsp;курьером, от&nbsp;логотипа до&nbsp;админки</p>
+    <h1 data-en="Laundries in Baku">Прачечные в&nbsp;Баку</h1>
+    <p class="case__lead" data-en="Laundry pickup and delivery, from logo to admin panel">Заказ стирки с&nbsp;курьером, от&nbsp;логотипа до&nbsp;админки</p>
   </div>
 
   <section class="block">
-    <h2>О проекте</h2>
+    <h2 data-en="About the project">О проекте</h2>
     <div class="block__body">
-      <p>Мини-приложение для сети прачечных: выбрать услугу, вызвать курьера, оплатить и&nbsp;следить за&nbsp;заказом.</p>
+      <p data-en="A mini app for a laundry chain: choose a service, call a courier, pay and track the order.">Мини-приложение для сети прачечных: выбрать услугу, вызвать курьера, оплатить и&nbsp;следить за&nbsp;заказом.</p>
     </div>
   </section>
 
   <section class="block">
-    <h2>Моя роль</h2>
+    <h2 data-en="My role">Моя роль</h2>
     <div class="block__body">
-      <p>Сделал дизайн всего приложения, UI&nbsp;kit, логотип и&nbsp;брендинг для рекламы.</p>
+      <p data-en="I designed the whole app, the UI kit, the logo and the advertising branding.">Сделал дизайн всего приложения, UI&nbsp;kit, логотип и&nbsp;брендинг для рекламы.</p>
     </div>
   </section>
 
   <div class="media">
-    <div class="phones" style="--c: #2f4be0" tabindex="0" role="region" aria-label="Экраны приложения">
-      <img src="../assets/img/laundry-home.webp" width="720" height="1559" alt="Главная" loading="lazy" decoding="async">
-      <img src="../assets/img/laundry-cart.webp" width="720" height="1559" alt="Корзина" loading="lazy" decoding="async">
-      <img src="../assets/img/laundry-status.webp" width="720" height="1559" alt="Статус заказа" loading="lazy" decoding="async">
+    <div class="phones" style="--c: #2f4be0" tabindex="0" role="region" aria-label="Экраны приложения" data-en-aria-label="App screens">
+      <img src="../assets/img/laundry-home.webp" width="720" height="1559" alt="Главная" loading="lazy" decoding="async" data-en-alt="Home">
+      <img src="../assets/img/laundry-cart.webp" width="720" height="1559" alt="Корзина" loading="lazy" decoding="async" data-en-alt="Cart">
+      <img src="../assets/img/laundry-status.webp" width="720" height="1559" alt="Статус заказа" loading="lazy" decoding="async" data-en-alt="Order status">
     </div>
   </div>
 
   <section class="block">
-    <h2>Исследование</h2>
+    <h2 data-en="Research">Исследование</h2>
     <div class="block__body">
-      <p>Изучил аудиторию и&nbsp;местные приложения, собрал вайрфреймы и&nbsp;прогнал их&nbsp;с&nbsp;пользователями.</p>
+      <p data-en="I studied the audience and local apps, built wireframes and tested them with users.">Изучил аудиторию и&nbsp;местные приложения, собрал вайрфреймы и&nbsp;прогнал их&nbsp;с&nbsp;пользователями.</p>
     </div>
   </section>
 
   <section class="block">
-    <h2>Админ-панель</h2>
+    <h2 data-en="Admin panel">Админ-панель</h2>
     <div class="block__body">
-      <p>Для курьеров и&nbsp;владельцев: заказы, клиенты, промокоды, отчёты.</p>
+      <p data-en="For couriers and owners: orders, customers, promo codes, reports.">Для курьеров и&nbsp;владельцев: заказы, клиенты, промокоды, отчёты.</p>
     </div>
   </section>
 
   <div class="media">
-    <img src="../assets/img/laundry-orders.webp" srcset="../assets/img/laundry-orders-1200.webp 1200w, ../assets/img/laundry-orders.webp 2400w" sizes="(max-width: 1290px) 100vw, 1252px" width="2400" height="1224" alt="Админ-панель: список заказов" class="shotframe" loading="lazy" decoding="async">
+    <img src="../assets/img/laundry-orders.webp" srcset="../assets/img/laundry-orders-1200.webp 1200w, ../assets/img/laundry-orders.webp 2400w" sizes="(max-width: 1290px) 100vw, 1252px" width="2400" height="1224" alt="Админ-панель: список заказов" class="shotframe" loading="lazy" decoding="async" data-en-alt="Admin panel: order list">
   </div>
 
   <div class="media">
-    <img src="../assets/img/laundry-reports.webp" srcset="../assets/img/laundry-reports-1200.webp 1200w, ../assets/img/laundry-reports.webp 2400w" sizes="(max-width: 1290px) 100vw, 1252px" width="2400" height="1224" alt="Админ-панель: отчёт за день" class="shotframe" loading="lazy" decoding="async">
+    <img src="../assets/img/laundry-reports.webp" srcset="../assets/img/laundry-reports-1200.webp 1200w, ../assets/img/laundry-reports.webp 2400w" sizes="(max-width: 1290px) 100vw, 1252px" width="2400" height="1224" alt="Админ-панель: отчёт за день" class="shotframe" loading="lazy" decoding="async" data-en-alt="Admin panel: daily report">
   </div>
 
   <a class="next" href="../fitness/">
-    <span class="next__label">Следующая работа</span>
+    <span class="next__label" data-en="Next project">Следующая работа</span>
     <span class="next__row">
-      <span class="next__title">Портал фитнес-клуба</span>
+      <span class="next__title" data-en="Fitness club portal">Портал фитнес-клуба</span>
       <span class="next__arrow"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10h13M11 5l5 5-5 5"></path></svg></span>
     </span>
   </a>
 </main>
 
 <footer class="footer" id="kontakty">
-  <h2>Есть задача? Пишите</h2>
-  <a class="pill" href="https://t.me/jf_off">Телеграм @jf_off<svg aria-hidden="true" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10h13M11 5l5 5-5 5"></path></svg></a>
-  <p>Илья Шаронов, 2026</p>
+  <h2 data-en="Got a project? Write to me">Есть задача? Пишите</h2>
+  <a class="pill" href="https://t.me/jf_off"><span data-en="Telegram @jf_off">Телеграм @jf_off</span><svg aria-hidden="true" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10h13M11 5l5 5-5 5"></path></svg></a>
+  <p data-en="Ilya Sharonov, 2026">Илья Шаронов, 2026</p>
 </footer>
 </body>
 </html>

@@ -63,12 +63,23 @@ a:focus-visible, button:focus-visible, .phones:focus-visible { outline: 3px soli
   display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 8px;
   padding: clamp(14px, 1.7vw, 24px) clamp(12px, 2.8vw, 40px);
 }
-.header__tg, .nav { background: var(--surface); box-shadow: 0 0 0 1px var(--edge), 0 14px 40px rgb(0 0 0 / 0.5); }
+.header__tg, .nav, .lang { background: var(--surface); box-shadow: 0 0 0 1px var(--edge), 0 14px 40px rgb(0 0 0 / 0.5); }
+@media (min-width: 761px) { .header .header__tg { width: 52px; } }
+.header__end { justify-self: end; display: flex; align-items: center; gap: 8px; }
 .header__tg {
-  justify-self: end; display: grid; place-items: center;
+  display: grid; place-items: center;
   width: clamp(44px, 3.7vw, 52px); aspect-ratio: 1; border-radius: 50%; transition: background-color 0.2s;
 }
 .nav { display: flex; padding: 4px; border-radius: 26px; }
+.lang { display: flex; padding: 4px; border-radius: 26px; }
+.lang[hidden] { display: none; }
+.lang button {
+  min-width: 44px; min-height: 44px; padding: 0 8px; border: 0; border-radius: 22px; background: none;
+  color: inherit; font: inherit; font-size: 14px; font-weight: 600; cursor: pointer; transition: background-color 0.2s;
+}
+.lang button:hover { background: var(--surface-hover); }
+.lang button[aria-pressed="true"] { background: var(--edge); }
+.lang-wait body { visibility: hidden; }
 .nav a {
   display: flex; align-items: center; min-height: 44px; padding: 0 20px; border-radius: 22px;
   font-size: 16px; font-weight: 500; text-decoration: none; white-space: nowrap; transition: background-color 0.2s;
@@ -267,6 +278,10 @@ a:focus-visible, button:focus-visible, .phones:focus-visible { outline: 3px soli
 @media (max-width: 760px) {
   .header { grid-template-columns: repeat(3, auto); justify-content: space-between; }
   .nav { padding: 0; }
+  .header__end { gap: 6px; }
+  .lang { padding: 0; border-radius: 50%; }
+  .lang button { width: 44px; padding: 0; }
+  .lang button[aria-pressed="true"] { display: none; }
   .film__player--wide .film__toggle span { width: 56px; height: 56px; }
   .nav a { padding: 0 12px; font-size: 15px; }
   .nav__extra { display: none !important; }
@@ -321,10 +336,19 @@ a:focus-visible, button:focus-visible, .phones:focus-visible { outline: 3px soli
   .card__more::after { content: ""; width: 20px; height: 20px; background: currentColor; mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 10h13M11 5l5 5-5 5'/%3E%3C/svg%3E"); }
 }
 
-@media (max-width: 360px) {
+/* На узких телефонах шапке с переключателем языка нужно меньше места */
+@media (max-width: 430px) {
   .nav a { padding: 0 9px; font-size: 14px; }
   .header__name { font-size: 14px; }
   .header { gap: 6px; }
+}
+@media (max-width: 379px) {
+  .header__name { width: min-content; line-height: 1.2; white-space: normal; }
+}
+@media (max-width: 340px) {
+  .header { gap: 4px; padding-inline: 10px; }
+  .nav a { padding: 0 7px; }
+  .header__end { gap: 4px; }
 }
 
 @media (prefers-reduced-motion: reduce) {

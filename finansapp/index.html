@@ -3,13 +3,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>FinansApp. Илья Шаронов</title>
-  <meta name="description" content="Приложение для личных финансов: счета, бюджет на день, анализ расходов и инвестиции. Идея, дизайн и разработка.">
+  <title data-en="FinansApp. Ilya Sharonov">FinansApp. Илья Шаронов</title>
+  <meta name="description" content="Приложение для личных финансов: счета, бюджет на день, анализ расходов и инвестиции. Идея, дизайн и разработка." data-en-content="Personal finance app: accounts, daily budget, spending analysis and investments. Idea, design and development.">
   <link rel="canonical" href="https://iles007.github.io/Portfolio/finansapp/">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="ru_RU">
-  <meta property="og:title" content="FinansApp. Илья Шаронов">
-  <meta property="og:description" content="Приложение для личных финансов: счета, бюджет на день, анализ расходов и инвестиции. Идея, дизайн и разработка.">
+  <meta property="og:title" content="FinansApp. Илья Шаронов" data-en-content="FinansApp. Ilya Sharonov">
+  <meta property="og:description" content="Приложение для личных финансов: счета, бюджет на день, анализ расходов и инвестиции. Идея, дизайн и разработка." data-en-content="Personal finance app: accounts, daily budget, spending analysis and investments. Idea, design and development.">
   <meta property="og:url" content="https://iles007.github.io/Portfolio/finansapp/">
   <meta property="og:image" content="https://iles007.github.io/Portfolio/assets/img/og.jpg">
   <meta name="twitter:card" content="summary_large_image">
@@ -17,20 +17,28 @@
   <link rel="icon" href="../favicon.svg" type="image/svg+xml">
   <link rel="preload" href="../assets/fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
   <script>if (!matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('wave')</script>
-  <link rel="stylesheet" href="../assets/css/style.css?v=7">
-  <script type="module" src="../assets/js/main.js?v=7"></script>
-  <script type="module" src="../assets/js/wave.js?v=7"></script>
+  <script>try{if((new URLSearchParams(location.search).get('lang')||localStorage.getItem('lang'))==='en'){const c=document.documentElement.classList;c.add('lang-wait');setTimeout(()=>c.remove('lang-wait'),2000)}}catch{}</script>
+  <link rel="stylesheet" href="../assets/css/style.css?v=8">
+  <script type="module" src="../assets/js/lang.js?v=8"></script>
+  <script type="module" src="../assets/js/main.js?v=8"></script>
+  <script type="module" src="../assets/js/wave.js?v=8"></script>
 </head>
 <body>
-<a class="skip" href="#main">К содержанию</a>
+<a class="skip" href="#main" data-en="Skip to content">К содержанию</a>
 <header class="header">
-  <a class="header__name" href="../">Шаронов Илья</a>
-  <nav class="nav" aria-label="Разделы">
-    <a href="../#raboty">Работы</a>
-    <a href="../about/">Обо мне</a>
-    <a href="#kontakty" class="nav__extra">Контакты</a>
+  <a class="header__name" href="../" data-en="Ilya Sharonov">Шаронов Илья</a>
+  <nav class="nav" aria-label="Разделы" data-en-aria-label="Sections">
+    <a href="../#raboty" data-en="Work">Работы</a>
+    <a href="../about/" data-en="About">Обо мне</a>
+    <a href="#kontakty" class="nav__extra" data-en="Contact">Контакты</a>
   </nav>
-  <a class="header__tg" href="https://t.me/jf_off" aria-label="Написать в Телеграм"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M21.6 3.2 2.9 10.4c-1.2.5-1.2 1.2-.2 1.5l4.8 1.5 1.8 5.6c.2.6.1.9.8.9.5 0 .7-.2 1-.5l2.3-2.3 4.8 3.6c.9.5 1.5.2 1.7-.8l3.1-14.9c.3-1.3-.5-1.9-1.4-1.8ZM8.6 13.1l9.3-5.9c.5-.3.9-.1.5.2l-7.7 7-.3 3.3-1.8-4.6Z"></path></svg></a>
+  <div class="header__end">
+    <div class="lang" role="group" aria-label="Язык" data-en-aria-label="Language" hidden>
+      <button type="button" lang="ru" data-lang="ru" aria-pressed="true" aria-label="Русский">RU</button>
+      <button type="button" lang="en" data-lang="en" aria-pressed="false" aria-label="English">EN</button>
+    </div>
+    <a class="header__tg" href="https://t.me/jf_off" aria-label="Написать в Телеграм" data-en-aria-label="Message me on Telegram"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M21.6 3.2 2.9 10.4c-1.2.5-1.2 1.2-.2 1.5l4.8 1.5 1.8 5.6c.2.6.1.9.8.9.5 0 .7-.2 1-.5l2.3-2.3 4.8 3.6c.9.5 1.5.2 1.7-.8l3.1-14.9c.3-1.3-.5-1.9-1.4-1.8ZM8.6 13.1l9.3-5.9c.5-.3.9-.1.5.2l-7.7 7-.3 3.3-1.8-4.6Z"></path></svg></a>
+  </div>
 </header>
 
 <main class="case" id="main">
@@ -45,46 +53,46 @@
   </div>
   <div class="case__head">
     <h1>FinansApp</h1>
-    <p class="case__lead">Личные финансы, которые хранятся только в&nbsp;телефоне</p>
+    <p class="case__lead" data-en="Personal finances that stay on your phone">Личные финансы, которые хранятся только в&nbsp;телефоне</p>
   </div>
 
   <section class="block">
-    <h2>О проекте</h2>
+    <h2 data-en="About the project">О проекте</h2>
     <div class="block__body">
-      <p>Приложение для учета финансов: счета, вклады, инвестиции, проекты и&nbsp;бюджеты. Показывает, сколько можно потратить сегодня и&nbsp;куда уходят деньги. Все данные остаются в&nbsp;телефоне, база зашифрована.</p>
+      <p data-en="A personal finance app: accounts, deposits, investments, projects and budgets. It shows how much you can spend today and where the money goes. All data stays on the phone, in an encrypted database.">Приложение для учета финансов: счета, вклады, инвестиции, проекты и&nbsp;бюджеты. Показывает, сколько можно потратить сегодня и&nbsp;куда уходят деньги. Все данные остаются в&nbsp;телефоне, база зашифрована.</p>
     </div>
   </section>
 
   <section class="block">
-    <h2>Моя роль</h2>
+    <h2 data-en="My role">Моя роль</h2>
     <div class="block__body">
-      <p>Свой проект: идея, дизайн и&nbsp;разработка на&nbsp;Flutter&nbsp;+ native</p>
+      <p data-en="My own project: idea, design and development in Flutter + native">Свой проект: идея, дизайн и&nbsp;разработка на&nbsp;Flutter&nbsp;+ native</p>
     </div>
   </section>
 
   <div class="media">
     <div class="film" style="--c: #232427">
       <div class="film__player">
-        <video src="../assets/video/finansapp-dark.mp4" poster="../assets/img/finansapp-home-dark.webp" width="720" height="1560" aria-label="Запись экрана FinansApp" muted loop playsinline controls preload="none"></video>
-        <button class="film__toggle" type="button" aria-label="Включить видео" hidden><span><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span></button>
+        <video src="../assets/video/finansapp-dark.mp4" poster="../assets/img/finansapp-home-dark.webp" width="720" height="1560" aria-label="Запись экрана FinansApp" muted loop playsinline controls preload="none" data-en-aria-label="FinansApp screen recording"></video>
+        <button class="film__toggle" type="button" aria-label="Включить видео" hidden data-en-aria-label="Play video"><span><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span></button>
       </div>
       <ul>
-        <li>Вход по&nbsp;PIN-коду</li>
-        <li>Весь баланс на&nbsp;одном экране</li>
-        <li>Суммы можно скрыть</li>
-        <li>Проекты, план и&nbsp;цели</li>
-        <li>Сколько можно потратить сегодня</li>
-        <li>Анализ доходов и&nbsp;расходов</li>
-        <li>Операции по&nbsp;карте по&nbsp;дням</li>
-        <li>Брокерский счёт и&nbsp;выплаты</li>
+        <li data-en="PIN code sign-in">Вход по&nbsp;PIN-коду</li>
+        <li data-en="Your whole balance on one screen">Весь баланс на&nbsp;одном экране</li>
+        <li data-en="Amounts can be hidden">Суммы можно скрыть</li>
+        <li data-en="Projects, plan and goals">Проекты, план и&nbsp;цели</li>
+        <li data-en="How much you can spend today">Сколько можно потратить сегодня</li>
+        <li data-en="Income and expense analysis">Анализ доходов и&nbsp;расходов</li>
+        <li data-en="Card transactions by day">Операции по&nbsp;карте по&nbsp;дням</li>
+        <li data-en="Brokerage account and payouts">Брокерский счёт и&nbsp;выплаты</li>
       </ul>
     </div>
   </div>
 
   <section class="block">
-    <h2>Анимации</h2>
+    <h2 data-en="Animations">Анимации</h2>
     <div class="block__body">
-      <p>Весь интерфейс сопровождают микроанимации, чтобы интерфейс выглядел дружелюбно, но&nbsp;не&nbsp;отвлекал пользователя.</p>
+      <p data-en="Micro-animations run throughout, so the interface feels friendly without getting in the way.">Весь интерфейс сопровождают микроанимации, чтобы интерфейс выглядел дружелюбно, но&nbsp;не&nbsp;отвлекал пользователя.</p>
     </div>
   </section>
 
@@ -92,64 +100,64 @@
     <div class="duo">
       <figure>
         <div class="film__player film__player--tile">
-          <video src="../assets/video/finansapp-expense.mp4" poster="../assets/img/finansapp-expense-poster.webp" width="1080" height="1200" aria-label="Анимация: запись расхода" muted loop playsinline controls preload="none"></video>
-          <button class="film__toggle" type="button" aria-label="Включить видео" hidden><span><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span></button>
+          <video src="../assets/video/finansapp-expense.mp4" poster="../assets/img/finansapp-expense-poster.webp" width="1080" height="1200" aria-label="Анимация: запись расхода" muted loop playsinline controls preload="none" data-en-aria-label="Animation: adding an expense"></video>
+          <button class="film__toggle" type="button" aria-label="Включить видео" hidden data-en-aria-label="Play video"><span><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span></button>
         </div>
-        <figcaption>Запись расхода</figcaption>
+        <figcaption data-en="Adding an expense">Запись расхода</figcaption>
       </figure>
       <figure>
         <div class="film__player film__player--tile">
-          <video src="../assets/video/finansapp-hide.mp4" poster="../assets/img/finansapp-hide-poster.webp" width="1080" height="1200" aria-label="Анимация: суммы скрываются и появляются" muted loop playsinline controls preload="none"></video>
-          <button class="film__toggle" type="button" aria-label="Включить видео" hidden><span><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span></button>
+          <video src="../assets/video/finansapp-hide.mp4" poster="../assets/img/finansapp-hide-poster.webp" width="1080" height="1200" aria-label="Анимация: суммы скрываются и появляются" muted loop playsinline controls preload="none" data-en-aria-label="Animation: amounts hide and reappear"></video>
+          <button class="film__toggle" type="button" aria-label="Включить видео" hidden data-en-aria-label="Play video"><span><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span></button>
         </div>
-        <figcaption>Скрытие сумм</figcaption>
+        <figcaption data-en="Hiding amounts">Скрытие сумм</figcaption>
       </figure>
     </div>
   </div>
 
   <section class="block">
-    <h2>Основная проблематика</h2>
+    <h2 data-en="The problem">Основная проблематика</h2>
     <div class="block__body">
-      <p>У&nbsp;людей есть несколько счетов в&nbsp;разных банках, есть наличные деньги, и&nbsp;ни&nbsp;один банк их не&nbsp;учитывает в&nbsp;транзакциях.</p>
+      <p data-en="People keep several accounts in different banks plus cash, and no bank counts the cash among its transactions.">У&nbsp;людей есть несколько счетов в&nbsp;разных банках, есть наличные деньги, и&nbsp;ни&nbsp;один банк их не&nbsp;учитывает в&nbsp;транзакциях.</p>
     </div>
   </section>
 
   <div class="media">
-    <div class="phones" style="--c: #232427" tabindex="0" role="region" aria-label="Экраны приложения">
-      <img src="../assets/img/finansapp-home-dark.webp" width="640" height="1387" alt="Главная: баланс и расходы за месяц" loading="lazy" decoding="async">
-      <img src="../assets/img/finansapp-plan-dark.webp" width="640" height="1387" alt="План, факт и цели" loading="lazy" decoding="async">
-      <img src="../assets/img/finansapp-accounts-dark.webp" width="640" height="1387" alt="Список счетов" loading="lazy" decoding="async">
+    <div class="phones" style="--c: #232427" tabindex="0" role="region" aria-label="Экраны приложения" data-en-aria-label="App screens">
+      <img src="../assets/img/finansapp-home-dark.webp" width="640" height="1387" alt="Главная: баланс и расходы за месяц" loading="lazy" decoding="async" data-en-alt="Home: balance and monthly spending">
+      <img src="../assets/img/finansapp-plan-dark.webp" width="640" height="1387" alt="План, факт и цели" loading="lazy" decoding="async" data-en-alt="Plan, actuals and goals">
+      <img src="../assets/img/finansapp-accounts-dark.webp" width="640" height="1387" alt="Список счетов" loading="lazy" decoding="async" data-en-alt="List of accounts">
     </div>
   </div>
 
   <section class="block">
-    <h2>Стопперы</h2>
+    <h2 data-en="Constraints">Стопперы</h2>
     <div class="block__body">
-      <p>Нужно было не&nbsp;переборщить с&nbsp;функционалом, чтобы приложение было полезно и&nbsp;новичкам, и&nbsp;уже опытным людям.</p>
+      <p data-en="I had to avoid piling on features, so the app stays useful to beginners and experienced users alike.">Нужно было не&nbsp;переборщить с&nbsp;функционалом, чтобы приложение было полезно и&nbsp;новичкам, и&nbsp;уже опытным людям.</p>
     </div>
   </section>
 
   <div class="media">
-    <div class="phones" style="--c: #232427" tabindex="0" role="region" aria-label="Экраны приложения">
-      <img src="../assets/img/finansapp-analytics-dark.webp" width="640" height="1387" alt="Анализ: структура расходов" loading="lazy" decoding="async">
-      <img src="../assets/img/finansapp-card-dark.webp" width="640" height="1387" alt="Операции по карте" loading="lazy" decoding="async">
-      <img src="../assets/img/finansapp-broker-dark.webp" width="640" height="1387" alt="Брокерский счёт" loading="lazy" decoding="async">
+    <div class="phones" style="--c: #232427" tabindex="0" role="region" aria-label="Экраны приложения" data-en-aria-label="App screens">
+      <img src="../assets/img/finansapp-analytics-dark.webp" width="640" height="1387" alt="Анализ: структура расходов" loading="lazy" decoding="async" data-en-alt="Analysis: spending breakdown">
+      <img src="../assets/img/finansapp-card-dark.webp" width="640" height="1387" alt="Операции по карте" loading="lazy" decoding="async" data-en-alt="Card transactions">
+      <img src="../assets/img/finansapp-broker-dark.webp" width="640" height="1387" alt="Брокерский счёт" loading="lazy" decoding="async" data-en-alt="Brokerage account">
     </div>
   </div>
 
   <a class="next" href="../renessans/">
-    <span class="next__label">Следующая работа</span>
+    <span class="next__label" data-en="Next project">Следующая работа</span>
     <span class="next__row">
-      <span class="next__title">Приложение и&nbsp;кабинет «Ренессанс Страхование»</span>
+      <span class="next__title" data-en="Renaissance Insurance app and customer portal">Приложение и&nbsp;кабинет «Ренессанс Страхование»</span>
       <span class="next__arrow"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10h13M11 5l5 5-5 5"></path></svg></span>
     </span>
   </a>
 </main>
 
 <footer class="footer" id="kontakty">
-  <h2>Есть задача? Пишите</h2>
-  <a class="pill" href="https://t.me/jf_off">Телеграм @jf_off<svg aria-hidden="true" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10h13M11 5l5 5-5 5"></path></svg></a>
-  <p>Илья Шаронов, 2026</p>
+  <h2 data-en="Got a project? Write to me">Есть задача? Пишите</h2>
+  <a class="pill" href="https://t.me/jf_off"><span data-en="Telegram @jf_off">Телеграм @jf_off</span><svg aria-hidden="true" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10h13M11 5l5 5-5 5"></path></svg></a>
+  <p data-en="Ilya Sharonov, 2026">Илья Шаронов, 2026</p>
 </footer>
 </body>
 </html>

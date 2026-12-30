@@ -3,105 +3,113 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Обо мне. Илья Шаронов</title>
-  <meta name="description" content="Опыт, команда и образование продуктового дизайнера Ильи Шаронова.">
+  <title data-en="About. Ilya Sharonov">Обо мне. Илья Шаронов</title>
+  <meta name="description" content="Опыт, команда и образование продуктового дизайнера Ильи Шаронова." data-en-content="Experience, team and education of product designer Ilya Sharonov.">
   <link rel="canonical" href="https://iles007.github.io/Portfolio/about/">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="ru_RU">
-  <meta property="og:title" content="Обо мне. Илья Шаронов">
-  <meta property="og:description" content="Опыт, команда и образование продуктового дизайнера Ильи Шаронова.">
+  <meta property="og:title" content="Обо мне. Илья Шаронов" data-en-content="About. Ilya Sharonov">
+  <meta property="og:description" content="Опыт, команда и образование продуктового дизайнера Ильи Шаронова." data-en-content="Experience, team and education of product designer Ilya Sharonov.">
   <meta property="og:url" content="https://iles007.github.io/Portfolio/about/">
   <meta property="og:image" content="https://iles007.github.io/Portfolio/assets/img/og.jpg">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="theme-color" content="#0d0d0e">
   <link rel="icon" href="../favicon.svg" type="image/svg+xml">
   <link rel="preload" href="../assets/fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../assets/css/style.css?v=7">
-  <script type="module" src="../assets/js/main.js?v=7"></script>
+  <script>try{if((new URLSearchParams(location.search).get('lang')||localStorage.getItem('lang'))==='en'){const c=document.documentElement.classList;c.add('lang-wait');setTimeout(()=>c.remove('lang-wait'),2000)}}catch{}</script>
+  <link rel="stylesheet" href="../assets/css/style.css?v=8">
+  <script type="module" src="../assets/js/lang.js?v=8"></script>
+  <script type="module" src="../assets/js/main.js?v=8"></script>
 </head>
 <body>
-<a class="skip" href="#main">К содержанию</a>
+<a class="skip" href="#main" data-en="Skip to content">К содержанию</a>
 <header class="header">
-  <a class="header__name" href="../">Шаронов Илья</a>
-  <nav class="nav" aria-label="Разделы">
-    <a href="../#raboty">Работы</a>
-    <a href="./" aria-current="page">Обо мне</a>
-    <a href="#kontakty" class="nav__extra">Контакты</a>
+  <a class="header__name" href="../" data-en="Ilya Sharonov">Шаронов Илья</a>
+  <nav class="nav" aria-label="Разделы" data-en-aria-label="Sections">
+    <a href="../#raboty" data-en="Work">Работы</a>
+    <a href="./" aria-current="page" data-en="About">Обо мне</a>
+    <a href="#kontakty" class="nav__extra" data-en="Contact">Контакты</a>
   </nav>
-  <a class="header__tg" href="https://t.me/jf_off" aria-label="Написать в Телеграм"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M21.6 3.2 2.9 10.4c-1.2.5-1.2 1.2-.2 1.5l4.8 1.5 1.8 5.6c.2.6.1.9.8.9.5 0 .7-.2 1-.5l2.3-2.3 4.8 3.6c.9.5 1.5.2 1.7-.8l3.1-14.9c.3-1.3-.5-1.9-1.4-1.8ZM8.6 13.1l9.3-5.9c.5-.3.9-.1.5.2l-7.7 7-.3 3.3-1.8-4.6Z"></path></svg></a>
+  <div class="header__end">
+    <div class="lang" role="group" aria-label="Язык" data-en-aria-label="Language" hidden>
+      <button type="button" lang="ru" data-lang="ru" aria-pressed="true" aria-label="Русский">RU</button>
+      <button type="button" lang="en" data-lang="en" aria-pressed="false" aria-label="English">EN</button>
+    </div>
+    <a class="header__tg" href="https://t.me/jf_off" aria-label="Написать в Телеграм" data-en-aria-label="Message me on Telegram"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M21.6 3.2 2.9 10.4c-1.2.5-1.2 1.2-.2 1.5l4.8 1.5 1.8 5.6c.2.6.1.9.8.9.5 0 .7-.2 1-.5l2.3-2.3 4.8 3.6c.9.5 1.5.2 1.7-.8l3.1-14.9c.3-1.3-.5-1.9-1.4-1.8ZM8.6 13.1l9.3-5.9c.5-.3.9-.1.5.2l-7.7 7-.3 3.3-1.8-4.6Z"></path></svg></a>
+  </div>
 </header>
 
 <main class="about" id="main">
-  <h1><span>Илья</span> <span>Шаронов</span></h1>
-  <p class="about__intro">Я отвечаю за весь дизайн в&nbsp;«Ренессанс Страхование»: приложение, личный кабинет, дизайн-систему и&nbsp;команду из&nbsp;пяти дизайнеров. А&nbsp;ещё делаю своё приложение <a href="../finansapp/">FinansApp</a>.</p>
+  <h1><span data-en="Ilya">Илья</span> <span data-en="Sharonov">Шаронов</span></h1>
+  <p class="about__intro" data-en="I lead all design at Renaissance Insurance: the app, the customer portal, the design system and a team of five designers. I also build my own app, &lt;a href=&quot;../finansapp/&quot;&gt;FinansApp&lt;/a&gt;.">Я отвечаю за весь дизайн в&nbsp;«Ренессанс Страхование»: приложение, личный кабинет, дизайн-систему и&nbsp;команду из&nbsp;пяти дизайнеров. А&nbsp;ещё делаю своё приложение <a href="../finansapp/">FinansApp</a>.</p>
 
   <section>
-    <h2>Менеджмент</h2>
+    <h2 data-en="Management">Менеджмент</h2>
     <dl class="rows">
       <div>
-        <dt>Ренессанс Страхование</dt>
-        <dd>Разработал систему грейдов<br>
+        <dt data-en="Renaissance Insurance">Ренессанс Страхование</dt>
+        <dd data-en="Developed a grading system for designers&lt;br&gt;Brought designers into the new SDD process&lt;br&gt;Ran team meetings and company-wide work presentations&lt;br&gt;A team of five designers: three senior and two mid-level">Разработал систему грейдов<br>
           Интегрировал дизайнеров в&nbsp;новый SDD-процесс<br>
           Проводил общекомандные встречи, презентацию работ на&nbsp;всю компанию<br>
           В&nbsp;команде пять дизайнеров: три senior и&nbsp;два middle</dd>
       </div>
       <div>
-        <dt>РСХБ</dt>
-        <dd>Распределял работу дизайнеров<br>
+        <dt data-en="RSHB">РСХБ</dt>
+        <dd data-en="Assigned work to designers&lt;br&gt;Hired four designers">Распределял работу дизайнеров<br>
           Нанял четырёх дизайнеров</dd>
       </div>
     </dl>
   </section>
 
   <section>
-    <h2>Опыт</h2>
+    <h2 data-en="Experience">Опыт</h2>
     <dl class="rows">
       <div>
-        <dt>Фев 2024 – сейчас</dt>
-        <dd><strong>Ренессанс Страхование</strong><span>Lead Product Designer. Отвечаю за весь продуктовый дизайн компании.</span></dd>
+        <dt data-en="Feb 2024 – present">Фев 2024 – сейчас</dt>
+        <dd><strong data-en="Renaissance Insurance">Ренессанс Страхование</strong><span data-en="Lead Product Designer. In charge of all product design at the company.">Lead Product Designer. Отвечаю за весь продуктовый дизайн компании.</span></dd>
       </div>
       <div>
-        <dt>Дек 2023 – фев 2024</dt>
-        <dd><strong>РСХБ-Интех</strong><span>Lead-дизайнер банка для бизнеса. Утвердил концепцию раздела платежей.</span></dd>
+        <dt data-en="Dec 2023 – Feb 2024">Дек 2023 – фев 2024</dt>
+        <dd><strong data-en="RSHB-Intech">РСХБ-Интех</strong><span data-en="Lead designer of the business banking product. Got the payments section concept approved.">Lead-дизайнер банка для бизнеса. Утвердил концепцию раздела платежей.</span></dd>
       </div>
       <div>
-        <dt>Мар 2022 – дек 2023</dt>
-        <dd><strong>Ренессанс Страхование</strong><span>Product UX/UI Designer. Первая версия приложения и&nbsp;кабинета, дизайн-система с&nbsp;нуля.</span></dd>
+        <dt data-en="Mar 2022 – Dec 2023">Мар 2022 – дек 2023</dt>
+        <dd><strong data-en="Renaissance Insurance">Ренессанс Страхование</strong><span data-en="Product UX/UI Designer. First version of the app and customer portal, a design system from scratch.">Product UX/UI Designer. Первая версия приложения и&nbsp;кабинета, дизайн-система с&nbsp;нуля.</span></dd>
       </div>
       <div>
-        <dt>Июл 2021 – мар 2022</dt>
-        <dd><strong>Сайтсофт</strong><span>UX/UI Designer. Больше десяти проектов, среди них ОДК, Минпромторг и&nbsp;Мосгордума.</span></dd>
+        <dt data-en="Jul 2021 – Mar 2022">Июл 2021 – мар 2022</dt>
+        <dd><strong data-en="Sitesoft">Сайтсофт</strong><span data-en="UX/UI Designer. More than ten projects, including United Engine Corporation, the Ministry of Industry and Trade and the Moscow City Duma.">UX/UI Designer. Больше десяти проектов, среди них ОДК, Минпромторг и&nbsp;Мосгордума.</span></dd>
       </div>
       <div>
-        <dt>Фев – июн 2021</dt>
-        <dd><strong>IVEstore</strong><span>Web Designer. Редизайн магазина, конверсия форм выросла на&nbsp;30&nbsp;%.</span></dd>
+        <dt data-en="Feb – Jun 2021">Фев – июн 2021</dt>
+        <dd><strong>IVEstore</strong><span data-en="Web Designer. Redesigned an online store; form conversion grew by 30%.">Web Designer. Редизайн магазина, конверсия форм выросла на&nbsp;30&nbsp;%.</span></dd>
       </div>
     </dl>
   </section>
 
   <section>
-    <h2>Учёба и&nbsp;статья</h2>
+    <h2 data-en="Education and writing">Учёба и&nbsp;статья</h2>
     <dl class="rows">
       <div>
         <dt>2026</dt>
-        <dd>Высшее образование&nbsp;— государственное и&nbsp;муниципальное управление (менеджмент).</dd>
+        <dd data-en="University degree in public and municipal administration (management).">Высшее образование&nbsp;— государственное и&nbsp;муниципальное управление (менеджмент).</dd>
       </div>
       <div>
         <dt>2024</dt>
-        <dd>Курс Ильи Бирмана, Бюро Горбунова.</dd>
+        <dd data-en="Ilya Birman’s course, Gorbunov Design Bureau.">Курс Ильи Бирмана, Бюро Горбунова.</dd>
       </div>
       <div>
-        <dt>Статья</dt>
-        <dd><a href="https://vc.ru/design/1705717-krossplatformennaya-dizain-sistema-kak-odin-proekt-stal-draiverom-masshtabnyh-izmenenii">О&nbsp;дизайн-системе, на&nbsp;VC</a></dd>
+        <dt data-en="Article">Статья</dt>
+        <dd><a href="https://vc.ru/design/1705717-krossplatformennaya-dizain-sistema-kak-odin-proekt-stal-draiverom-masshtabnyh-izmenenii" data-en="About the design system, on VC (in Russian)">О&nbsp;дизайн-системе, на&nbsp;VC</a></dd>
       </div>
     </dl>
   </section>
 </main>
 
 <footer class="footer" id="kontakty">
-  <h2>Есть задача? Пишите</h2>
-  <a class="pill" href="https://t.me/jf_off">Телеграм @jf_off<svg aria-hidden="true" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10h13M11 5l5 5-5 5"></path></svg></a>
-  <p>Илья Шаронов, 2026</p>
+  <h2 data-en="Got a project? Write to me">Есть задача? Пишите</h2>
+  <a class="pill" href="https://t.me/jf_off"><span data-en="Telegram @jf_off">Телеграм @jf_off</span><svg aria-hidden="true" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10h13M11 5l5 5-5 5"></path></svg></a>
+  <p data-en="Ilya Sharonov, 2026">Илья Шаронов, 2026</p>
 </footer>
 </body>
 </html>

@@ -116,12 +116,14 @@ document.querySelectorAll('.film__player').forEach((player) => {
 
   const sync = () => {
     button.toggleAttribute('data-paused', video.paused);
-    button.setAttribute('aria-label', video.paused ? 'Включить видео' : 'Остановить видео');
+    const en = document.documentElement.lang === 'en';
+    button.setAttribute('aria-label', video.paused ? (en ? 'Play video' : 'Включить видео') : (en ? 'Pause video' : 'Остановить видео'));
   };
   const play = () => video.play().catch(sync);
 
   video.addEventListener('play', sync);
   video.addEventListener('pause', sync);
+  document.addEventListener('langchange', sync);
   button.addEventListener('click', () => {
     stopped = !video.paused;
     if (stopped) video.pause(); else play();

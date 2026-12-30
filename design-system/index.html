@@ -3,13 +3,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Дизайн-система и конструктор страниц на сайте. Илья Шаронов</title>
-  <meta name="description" content="Дизайн-система и конструктор страниц «Ренессанс Страхование»: больше 80 компонентов для 30 команд.">
+  <title data-en="Design system and website page builder. Ilya Sharonov">Дизайн-система и конструктор страниц на сайте. Илья Шаронов</title>
+  <meta name="description" content="Дизайн-система и конструктор страниц «Ренессанс Страхование»: больше 80 компонентов для 30 команд." data-en-content="Renaissance Insurance design system and page builder: more than 80 components for 30 teams.">
   <link rel="canonical" href="https://iles007.github.io/Portfolio/design-system/">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="ru_RU">
-  <meta property="og:title" content="Дизайн-система и конструктор страниц на сайте. Илья Шаронов">
-  <meta property="og:description" content="Дизайн-система и конструктор страниц «Ренессанс Страхование»: больше 80 компонентов для 30 команд.">
+  <meta property="og:title" content="Дизайн-система и конструктор страниц на сайте. Илья Шаронов" data-en-content="Design system and website page builder. Ilya Sharonov">
+  <meta property="og:description" content="Дизайн-система и конструктор страниц «Ренессанс Страхование»: больше 80 компонентов для 30 команд." data-en-content="Renaissance Insurance design system and page builder: more than 80 components for 30 teams.">
   <meta property="og:url" content="https://iles007.github.io/Portfolio/design-system/">
   <meta property="og:image" content="https://iles007.github.io/Portfolio/assets/img/og.jpg">
   <meta name="twitter:card" content="summary_large_image">
@@ -17,20 +17,28 @@
   <link rel="icon" href="../favicon.svg" type="image/svg+xml">
   <link rel="preload" href="../assets/fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
   <script>if (!matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('wave')</script>
-  <link rel="stylesheet" href="../assets/css/style.css?v=7">
-  <script type="module" src="../assets/js/main.js?v=7"></script>
-  <script type="module" src="../assets/js/wave.js?v=7"></script>
+  <script>try{if((new URLSearchParams(location.search).get('lang')||localStorage.getItem('lang'))==='en'){const c=document.documentElement.classList;c.add('lang-wait');setTimeout(()=>c.remove('lang-wait'),2000)}}catch{}</script>
+  <link rel="stylesheet" href="../assets/css/style.css?v=8">
+  <script type="module" src="../assets/js/lang.js?v=8"></script>
+  <script type="module" src="../assets/js/main.js?v=8"></script>
+  <script type="module" src="../assets/js/wave.js?v=8"></script>
 </head>
 <body>
-<a class="skip" href="#main">К содержанию</a>
+<a class="skip" href="#main" data-en="Skip to content">К содержанию</a>
 <header class="header">
-  <a class="header__name" href="../">Шаронов Илья</a>
-  <nav class="nav" aria-label="Разделы">
-    <a href="../#raboty">Работы</a>
-    <a href="../about/">Обо мне</a>
-    <a href="#kontakty" class="nav__extra">Контакты</a>
+  <a class="header__name" href="../" data-en="Ilya Sharonov">Шаронов Илья</a>
+  <nav class="nav" aria-label="Разделы" data-en-aria-label="Sections">
+    <a href="../#raboty" data-en="Work">Работы</a>
+    <a href="../about/" data-en="About">Обо мне</a>
+    <a href="#kontakty" class="nav__extra" data-en="Contact">Контакты</a>
   </nav>
-  <a class="header__tg" href="https://t.me/jf_off" aria-label="Написать в Телеграм"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M21.6 3.2 2.9 10.4c-1.2.5-1.2 1.2-.2 1.5l4.8 1.5 1.8 5.6c.2.6.1.9.8.9.5 0 .7-.2 1-.5l2.3-2.3 4.8 3.6c.9.5 1.5.2 1.7-.8l3.1-14.9c.3-1.3-.5-1.9-1.4-1.8ZM8.6 13.1l9.3-5.9c.5-.3.9-.1.5.2l-7.7 7-.3 3.3-1.8-4.6Z"></path></svg></a>
+  <div class="header__end">
+    <div class="lang" role="group" aria-label="Язык" data-en-aria-label="Language" hidden>
+      <button type="button" lang="ru" data-lang="ru" aria-pressed="true" aria-label="Русский">RU</button>
+      <button type="button" lang="en" data-lang="en" aria-pressed="false" aria-label="English">EN</button>
+    </div>
+    <a class="header__tg" href="https://t.me/jf_off" aria-label="Написать в Телеграм" data-en-aria-label="Message me on Telegram"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M21.6 3.2 2.9 10.4c-1.2.5-1.2 1.2-.2 1.5l4.8 1.5 1.8 5.6c.2.6.1.9.8.9.5 0 .7-.2 1-.5l2.3-2.3 4.8 3.6c.9.5 1.5.2 1.7-.8l3.1-14.9c.3-1.3-.5-1.9-1.4-1.8ZM8.6 13.1l9.3-5.9c.5-.3.9-.1.5.2l-7.7 7-.3 3.3-1.8-4.6Z"></path></svg></a>
+  </div>
 </header>
 
 <main class="case" id="main">
@@ -52,64 +60,64 @@
     </div>
   </div>
   <div class="case__head">
-    <h1>Дизайн-система и&nbsp;конструктор страниц на&nbsp;сайте</h1>
-    <p class="case__lead">Больше 30&nbsp;команд работают на&nbsp;одних компонентах</p>
+    <h1 data-en="Design system and website page builder">Дизайн-система и&nbsp;конструктор страниц на&nbsp;сайте</h1>
+    <p class="case__lead" data-en="More than 30 teams build with the same components">Больше 30&nbsp;команд работают на&nbsp;одних компонентах</p>
   </div>
 
   <section class="block">
-    <h2>О проекте</h2>
+    <h2 data-en="About the project">О проекте</h2>
     <div class="block__body">
-      <p>Общая система для всех продуктов «Ренессанс Страхование». Она покрывает больше 80&nbsp;% сценариев, а&nbsp;новые продукты сразу собирают на&nbsp;ней.</p>
+      <p data-en="One system for every Renaissance Insurance product. It covers more than 80% of use cases, and new products are built on it from the start.">Общая система для всех продуктов «Ренессанс Страхование». Она покрывает больше 80&nbsp;% сценариев, а&nbsp;новые продукты сразу собирают на&nbsp;ней.</p>
     </div>
   </section>
 
   <section class="block">
-    <h2>Моя роль</h2>
+    <h2 data-en="My role">Моя роль</h2>
     <div class="block__body">
-      <p>Начал систему с&nbsp;нуля и&nbsp;веду ее. Создал и&nbsp;частично переделал больше 80&nbsp;компонентов, это больше 1000&nbsp;вариаций. Лидировал ее внедрение в&nbsp;продукты.</p>
+      <p data-en="I started the system from scratch and still run it. I created, and partly reworked, more than 80 components with over 1,000 variants, and led its rollout across products.">Начал систему с&nbsp;нуля и&nbsp;веду ее. Создал и&nbsp;частично переделал больше 80&nbsp;компонентов, это больше 1000&nbsp;вариаций. Лидировал ее внедрение в&nbsp;продукты.</p>
     </div>
   </section>
 
   <section class="block">
-    <h2>Блокеры</h2>
+    <h2 data-en="Blockers">Блокеры</h2>
     <div class="block__body">
       <ul class="dashes">
-        <li><span>Нет выделенной разработки&nbsp;— о&nbsp;ресурсах договаривался с&nbsp;ПО разных команд</span></li>
-        <li><span>На&nbsp;внутренних интерфейсах&nbsp;— другой фреймворк, и&nbsp;ДС делалась с&nbsp;нуля</span></li>
+        <li><span data-en="No dedicated developers: I negotiated capacity with product owners across teams">Нет выделенной разработки&nbsp;— о&nbsp;ресурсах договаривался с&nbsp;ПО разных команд</span></li>
+        <li><span data-en="Internal tools ran on a different framework, so their design system was built from scratch">На&nbsp;внутренних интерфейсах&nbsp;— другой фреймворк, и&nbsp;ДС делалась с&nbsp;нуля</span></li>
       </ul>
     </div>
   </section>
 
   <section class="block">
-    <h2>Результаты</h2>
+    <h2 data-en="Results">Результаты</h2>
     <dl class="stats">
       <div>
         <dt>30+</dt>
-        <dd>команд пользуются системой</dd>
+        <dd data-en="teams use the system">команд пользуются системой</dd>
       </div>
       <div>
         <dt>80+</dt>
-        <dd>компонентов</dd>
+        <dd data-en="components">компонентов</dd>
       </div>
       <div>
-        <dt>−30&nbsp;%</dt>
-        <dd>время вывода продукта на&nbsp;рынок</dd>
+        <dt data-en="−30%">−30&nbsp;%</dt>
+        <dd data-en="time to market">время вывода продукта на&nbsp;рынок</dd>
       </div>
       <div>
         <dt>100+</dt>
-        <dd>лендингов собрали в&nbsp;конструкторе</dd>
+        <dd data-en="landing pages built with the builder">лендингов собрали в&nbsp;конструкторе</dd>
       </div>
     </dl>
   </section>
 
   <section class="block">
-    <h2>Что внутри</h2>
+    <h2 data-en="What’s inside">Что внутри</h2>
     <div class="block__body">
       <ul class="dashes">
-        <li><span>Семантическая палитра на&nbsp;JSON-токенах</span></li>
-        <li><span>Система шрифтов</span></li>
-        <li><span>Компоненты с&nbsp;описанием, как и&nbsp;когда их&nbsp;использовать</span></li>
-        <li><span>Общая база знаний со&nbsp;ссылками на&nbsp;код и&nbsp;дизайн</span></li>
+        <li><span data-en="Semantic color palette in JSON tokens">Семантическая палитра на&nbsp;JSON-токенах</span></li>
+        <li><span data-en="Type system">Система шрифтов</span></li>
+        <li><span data-en="Components with guidance on how and when to use them">Компоненты с&nbsp;описанием, как и&nbsp;когда их&nbsp;использовать</span></li>
+        <li><span data-en="Shared knowledge base linking to code and design">Общая база знаний со&nbsp;ссылками на&nbsp;код и&nbsp;дизайн</span></li>
       </ul>
     </div>
   </section>
@@ -118,93 +126,93 @@
     <div class="kit">
       <div class="kit__col span-2">
         <div class="piece piece--violet">
-          <h3>Выбор периода</h3>
+          <h3 data-en="Date range picker">Выбор периода</h3>
           <div class="piece__body">
-            <img src="../assets/img/ds-date-field.webp" width="600" height="112" alt="Поле с датами" style="width: 300px" loading="lazy" decoding="async">
-            <img src="../assets/img/ds-calendar.webp" width="664" height="784" alt="Календарь с выбранным периодом" style="width: 332px" loading="lazy" decoding="async">
+            <img src="../assets/img/ds-date-field.webp" width="600" height="112" alt="Поле с датами" style="width: 300px" loading="lazy" decoding="async" data-en-alt="Date field">
+            <img src="../assets/img/ds-calendar.webp" width="664" height="784" alt="Календарь с выбранным периодом" style="width: 332px" loading="lazy" decoding="async" data-en-alt="Calendar with a selected range">
           </div>
         </div>
         <div class="piece piece--violet">
-          <h3>Кнопки</h3>
+          <h3 data-en="Buttons">Кнопки</h3>
           <div class="piece__body">
             <div class="panel">
-              <img src="../assets/img/ds-buttons.webp" width="722" height="250" alt="Пять видов кнопок" style="width: 361px" loading="lazy" decoding="async">
+              <img src="../assets/img/ds-buttons.webp" width="722" height="250" alt="Пять видов кнопок" style="width: 361px" loading="lazy" decoding="async" data-en-alt="Five button styles">
             </div>
           </div>
         </div>
       </div>
       <div class="kit__col span-2">
         <div class="piece">
-          <h3>Карточка продукта</h3>
+          <h3 data-en="Product card">Карточка продукта</h3>
           <div class="piece__body">
-            <img src="../assets/img/ds-product.webp" width="936" height="882" alt="Карточка продукта, обычное состояние" class="product" loading="lazy" decoding="async">
-            <img src="../assets/img/ds-product-added.webp" width="936" height="882" alt="Карточка продукта, товар добавлен" class="product product--second" loading="lazy" decoding="async">
+            <img src="../assets/img/ds-product.webp" width="936" height="882" alt="Карточка продукта, обычное состояние" class="product" loading="lazy" decoding="async" data-en-alt="Product card, default state">
+            <img src="../assets/img/ds-product-added.webp" width="936" height="882" alt="Карточка продукта, товар добавлен" class="product product--second" loading="lazy" decoding="async" data-en-alt="Product card, item added">
           </div>
         </div>
       </div>
       <div class="kit__col span-2">
         <div class="piece">
-          <h3>Загрузка файлов</h3>
+          <h3 data-en="File upload">Загрузка файлов</h3>
           <div class="piece__body">
             <div class="panel">
-              <img src="../assets/img/ds-upload.webp" width="746" height="432" alt="Загрузка файлов: выбор и ход загрузки" class="wide" loading="lazy" decoding="async">
+              <img src="../assets/img/ds-upload.webp" width="746" height="432" alt="Загрузка файлов: выбор и ход загрузки" class="wide" loading="lazy" decoding="async" data-en-alt="File upload: picking a file and progress">
             </div>
           </div>
         </div>
         <div class="piece piece--violet">
-          <h3>Поля ввода</h3>
+          <h3 data-en="Input fields">Поля ввода</h3>
           <div class="piece__body">
             <div class="panel">
-              <img src="../assets/img/ds-input-focus.webp" width="920" height="112" alt="Поле в фокусе" class="wide" loading="lazy" decoding="async">
-              <img src="../assets/img/ds-input-error.webp" width="920" height="152" alt="Поле с ошибкой" class="wide" loading="lazy" decoding="async">
-              <img src="../assets/img/ds-input-success.webp" width="920" height="152" alt="Поле заполнено верно" class="wide" loading="lazy" decoding="async">
+              <img src="../assets/img/ds-input-focus.webp" width="920" height="112" alt="Поле в фокусе" class="wide" loading="lazy" decoding="async" data-en-alt="Focused field">
+              <img src="../assets/img/ds-input-error.webp" width="920" height="152" alt="Поле с ошибкой" class="wide" loading="lazy" decoding="async" data-en-alt="Field with an error">
+              <img src="../assets/img/ds-input-success.webp" width="920" height="152" alt="Поле заполнено верно" class="wide" loading="lazy" decoding="async" data-en-alt="Correctly filled field">
             </div>
           </div>
         </div>
         <div class="piece">
-          <h3>Переключатели и&nbsp;чекбоксы</h3>
+          <h3 data-en="Toggles and checkboxes">Переключатели и&nbsp;чекбоксы</h3>
           <div class="piece__body">
             <div class="panel panel--row">
-              <img src="../assets/img/ds-switches.webp" width="74" height="116" alt="Переключатели" style="width: 37px" loading="lazy" decoding="async">
-              <img src="../assets/img/ds-checkboxes.webp" width="200" height="116" alt="Чекбоксы" style="width: 100px" loading="lazy" decoding="async">
+              <img src="../assets/img/ds-switches.webp" width="74" height="116" alt="Переключатели" style="width: 37px" loading="lazy" decoding="async" data-en-alt="Toggles">
+              <img src="../assets/img/ds-checkboxes.webp" width="200" height="116" alt="Чекбоксы" style="width: 100px" loading="lazy" decoding="async" data-en-alt="Checkboxes">
             </div>
           </div>
         </div>
       </div>
       <div class="piece span-3">
-        <h3>Шаги</h3>
+        <h3 data-en="Steps">Шаги</h3>
         <div class="piece__body">
           <div class="panel">
-            <img src="../assets/img/ds-steps.webp" width="902" height="136" alt="Шаги формы" style="width: 451px" loading="lazy" decoding="async">
+            <img src="../assets/img/ds-steps.webp" width="902" height="136" alt="Шаги формы" style="width: 451px" loading="lazy" decoding="async" data-en-alt="Form steps">
           </div>
         </div>
       </div>
       <div class="piece span-3">
-        <h3>Ползунок</h3>
+        <h3 data-en="Slider">Ползунок</h3>
         <div class="piece__body">
           <div class="panel">
-            <img src="../assets/img/ds-range.webp" width="664" height="182" alt="Ползунок срока страхования" style="width: 332px" loading="lazy" decoding="async">
+            <img src="../assets/img/ds-range.webp" width="664" height="182" alt="Ползунок срока страхования" style="width: 332px" loading="lazy" decoding="async" data-en-alt="Insurance term slider">
           </div>
         </div>
       </div>
       <div class="piece piece--violet span-4">
-        <h3>Уведомления</h3>
+        <h3 data-en="Notifications">Уведомления</h3>
         <div class="piece__body">
           <picture class="wide">
             <source media="(max-width: 760px)" srcset="../assets/img/ds-notice-success-m.webp" width="576" height="296">
-            <img src="../assets/img/ds-notice-success.webp" width="1720" height="128" alt="Уведомление об успехе" class="wide" loading="lazy" decoding="async">
+            <img src="../assets/img/ds-notice-success.webp" width="1720" height="128" alt="Уведомление об успехе" class="wide" loading="lazy" decoding="async" data-en-alt="Success notification">
           </picture>
           <picture class="wide">
             <source media="(max-width: 760px)" srcset="../assets/img/ds-notice-warning-m.webp" width="576" height="296">
-            <img src="../assets/img/ds-notice-warning.webp" width="1720" height="128" alt="Предупреждение" class="wide" loading="lazy" decoding="async">
+            <img src="../assets/img/ds-notice-warning.webp" width="1720" height="128" alt="Предупреждение" class="wide" loading="lazy" decoding="async" data-en-alt="Warning">
           </picture>
         </div>
       </div>
       <div class="piece span-2">
-        <h3>Метки</h3>
+        <h3 data-en="Tags">Метки</h3>
         <div class="piece__body">
           <div class="panel">
-            <img src="../assets/img/ds-badges.webp" width="634" height="132" alt="Метки статусов" style="width: 317px" loading="lazy" decoding="async">
+            <img src="../assets/img/ds-badges.webp" width="634" height="132" alt="Метки статусов" style="width: 317px" loading="lazy" decoding="async" data-en-alt="Status tags">
           </div>
         </div>
       </div>
@@ -212,37 +220,37 @@
   </div>
 
   <section class="block">
-    <h2>Конструктор страниц</h2>
+    <h2 data-en="Page builder">Конструктор страниц</h2>
     <div class="block__body">
-      <p>Набор готовых блоков и&nbsp;шаблонов для renins.ru. Страницы собирают без разработчиков, дизайнеры только проверяют.</p>
-      <p>Лендинг готов за&nbsp;четыре часа вместо недели.</p>
+      <p data-en="A set of ready-made blocks and templates for renins.ru. Pages are assembled without developers; designers only review them.">Набор готовых блоков и&nbsp;шаблонов для renins.ru. Страницы собирают без разработчиков, дизайнеры только проверяют.</p>
+      <p data-en="A landing page takes four hours instead of a week.">Лендинг готов за&nbsp;четыре часа вместо недели.</p>
     </div>
   </section>
 
   <div class="media">
-    <img src="../assets/img/landing-reviews.webp" srcset="../assets/img/landing-reviews-1200.webp 1200w, ../assets/img/landing-reviews.webp 2400w" sizes="(max-width: 1290px) 100vw, 1252px" width="2400" height="1169" alt="Блок конструктора: карточки отзывов" class="shotframe" loading="lazy" decoding="async">
+    <img src="../assets/img/landing-reviews.webp" srcset="../assets/img/landing-reviews-1200.webp 1200w, ../assets/img/landing-reviews.webp 2400w" sizes="(max-width: 1290px) 100vw, 1252px" width="2400" height="1169" alt="Блок конструктора: карточки отзывов" class="shotframe" loading="lazy" decoding="async" data-en-alt="Builder block: review cards">
   </div>
 
   <section class="block">
-    <h2>Статья</h2>
+    <h2 data-en="Article">Статья</h2>
     <div class="block__body">
-      <p>Подробно рассказал о&nbsp;системе <a href="https://vc.ru/design/1705717-krossplatformennaya-dizain-sistema-kak-odin-proekt-stal-draiverom-masshtabnyh-izmenenii">в&nbsp;статье на&nbsp;VC</a>.</p>
+      <p data-en="I described the system in detail &lt;a href=&quot;https://vc.ru/design/1705717-krossplatformennaya-dizain-sistema-kak-odin-proekt-stal-draiverom-masshtabnyh-izmenenii&quot;&gt;in an article on VC&lt;/a&gt; (in Russian).">Подробно рассказал о&nbsp;системе <a href="https://vc.ru/design/1705717-krossplatformennaya-dizain-sistema-kak-odin-proekt-stal-draiverom-masshtabnyh-izmenenii">в&nbsp;статье на&nbsp;VC</a>.</p>
     </div>
   </section>
 
   <a class="next" href="../laundry/">
-    <span class="next__label">Следующая работа</span>
+    <span class="next__label" data-en="Next project">Следующая работа</span>
     <span class="next__row">
-      <span class="next__title">Прачечные в&nbsp;Баку</span>
+      <span class="next__title" data-en="Laundries in Baku">Прачечные в&nbsp;Баку</span>
       <span class="next__arrow"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10h13M11 5l5 5-5 5"></path></svg></span>
     </span>
   </a>
 </main>
 
 <footer class="footer" id="kontakty">
-  <h2>Есть задача? Пишите</h2>
-  <a class="pill" href="https://t.me/jf_off">Телеграм @jf_off<svg aria-hidden="true" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10h13M11 5l5 5-5 5"></path></svg></a>
-  <p>Илья Шаронов, 2026</p>
+  <h2 data-en="Got a project? Write to me">Есть задача? Пишите</h2>
+  <a class="pill" href="https://t.me/jf_off"><span data-en="Telegram @jf_off">Телеграм @jf_off</span><svg aria-hidden="true" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10h13M11 5l5 5-5 5"></path></svg></a>
+  <p data-en="Ilya Sharonov, 2026">Илья Шаронов, 2026</p>
 </footer>
 </body>
 </html>

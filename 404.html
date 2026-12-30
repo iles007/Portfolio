@@ -3,17 +3,19 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Страница не найдена. Илья Шаронов</title>
+  <title data-en="Page not found. Ilya Sharonov">Страница не найдена. Илья Шаронов</title>
   <meta name="robots" content="noindex">
   <!-- GitHub Pages отдаёт эту страницу с любого адреса, поэтому пути считаем от корня сайта -->
   <base href="/Portfolio/">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="assets/css/style.css?v=7">
+  <script>try{if((new URLSearchParams(location.search).get('lang')||localStorage.getItem('lang'))==='en'){const c=document.documentElement.classList;c.add('lang-wait');setTimeout(()=>c.remove('lang-wait'),2000)}}catch{}</script>
+  <link rel="stylesheet" href="assets/css/style.css?v=8">
+  <script type="module" src="assets/js/lang.js?v=8"></script>
 </head>
 <body>
 <main class="lost">
-  <h1>Такой страницы нет</h1>
-  <a class="pill" href="./">На главную<svg aria-hidden="true" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10h13M11 5l5 5-5 5"></path></svg></a>
+  <h1 data-en="This page doesn’t exist">Такой страницы нет</h1>
+  <a class="pill" href="./"><span data-en="Back to home">На главную</span><svg aria-hidden="true" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10h13M11 5l5 5-5 5"></path></svg></a>
 </main>
 </body>
 </html>

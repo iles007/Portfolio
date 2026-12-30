@@ -3,13 +3,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Илья Шаронов, продуктовый дизайнер</title>
-  <meta name="description" content="Портфолио продуктового дизайнера. FinansApp, приложение и дизайн-система «Ренессанс Страхование» и другие работы.">
+  <title data-en="Ilya Sharonov, product designer">Илья Шаронов, продуктовый дизайнер</title>
+  <meta name="description" content="Портфолио продуктового дизайнера. FinansApp, приложение и дизайн-система «Ренессанс Страхование» и другие работы." data-en-content="Product designer portfolio: FinansApp, the Renaissance Insurance app and design system, and other work.">
   <link rel="canonical" href="https://iles007.github.io/Portfolio/">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="ru_RU">
-  <meta property="og:title" content="Илья Шаронов, продуктовый дизайнер">
-  <meta property="og:description" content="Портфолио продуктового дизайнера. FinansApp, приложение и дизайн-система «Ренессанс Страхование» и другие работы.">
+  <meta property="og:title" content="Илья Шаронов, продуктовый дизайнер" data-en-content="Ilya Sharonov, product designer">
+  <meta property="og:description" content="Портфолио продуктового дизайнера. FinansApp, приложение и дизайн-система «Ренессанс Страхование» и другие работы." data-en-content="Product designer portfolio: FinansApp, the Renaissance Insurance app and design system, and other work.">
   <meta property="og:url" content="https://iles007.github.io/Portfolio/">
   <meta property="og:image" content="https://iles007.github.io/Portfolio/assets/img/og.jpg">
   <meta name="twitter:card" content="summary_large_image">
@@ -17,24 +17,32 @@
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preload" href="assets/fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
   <script>if (!matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('wave')</script>
-  <link rel="stylesheet" href="assets/css/style.css?v=7">
-  <script type="module" src="assets/js/main.js?v=7"></script>
-  <script type="module" src="assets/js/wave.js?v=7"></script>
+  <script>try{if((new URLSearchParams(location.search).get('lang')||localStorage.getItem('lang'))==='en'){const c=document.documentElement.classList;c.add('lang-wait');setTimeout(()=>c.remove('lang-wait'),2000)}}catch{}</script>
+  <link rel="stylesheet" href="assets/css/style.css?v=8">
+  <script type="module" src="assets/js/lang.js?v=8"></script>
+  <script type="module" src="assets/js/main.js?v=8"></script>
+  <script type="module" src="assets/js/wave.js?v=8"></script>
 </head>
 <body>
-<a class="skip" href="#main">К содержанию</a>
+<a class="skip" href="#main" data-en="Skip to content">К содержанию</a>
 <header class="header">
-  <a class="header__name" href="./">Шаронов Илья</a>
-  <nav class="nav" aria-label="Разделы">
-    <a href="#raboty" aria-current="page">Работы</a>
-    <a href="about/">Обо мне</a>
-    <a href="#kontakty" class="nav__extra">Контакты</a>
+  <a class="header__name" href="./" data-en="Ilya Sharonov">Шаронов Илья</a>
+  <nav class="nav" aria-label="Разделы" data-en-aria-label="Sections">
+    <a href="#raboty" aria-current="page" data-en="Work">Работы</a>
+    <a href="about/" data-en="About">Обо мне</a>
+    <a href="#kontakty" class="nav__extra" data-en="Contact">Контакты</a>
   </nav>
-  <a class="header__tg" href="https://t.me/jf_off" aria-label="Написать в Телеграм"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M21.6 3.2 2.9 10.4c-1.2.5-1.2 1.2-.2 1.5l4.8 1.5 1.8 5.6c.2.6.1.9.8.9.5 0 .7-.2 1-.5l2.3-2.3 4.8 3.6c.9.5 1.5.2 1.7-.8l3.1-14.9c.3-1.3-.5-1.9-1.4-1.8ZM8.6 13.1l9.3-5.9c.5-.3.9-.1.5.2l-7.7 7-.3 3.3-1.8-4.6Z"></path></svg></a>
+  <div class="header__end">
+    <div class="lang" role="group" aria-label="Язык" data-en-aria-label="Language" hidden>
+      <button type="button" lang="ru" data-lang="ru" aria-pressed="true" aria-label="Русский">RU</button>
+      <button type="button" lang="en" data-lang="en" aria-pressed="false" aria-label="English">EN</button>
+    </div>
+    <a class="header__tg" href="https://t.me/jf_off" aria-label="Написать в Телеграм" data-en-aria-label="Message me on Telegram"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M21.6 3.2 2.9 10.4c-1.2.5-1.2 1.2-.2 1.5l4.8 1.5 1.8 5.6c.2.6.1.9.8.9.5 0 .7-.2 1-.5l2.3-2.3 4.8 3.6c.9.5 1.5.2 1.7-.8l3.1-14.9c.3-1.3-.5-1.9-1.4-1.8ZM8.6 13.1l9.3-5.9c.5-.3.9-.1.5.2l-7.7 7-.3 3.3-1.8-4.6Z"></path></svg></a>
+  </div>
 </header>
 
 <main id="main">
-  <section class="hero" aria-label="Илья Шаронов">
+  <section class="hero" aria-label="Илья Шаронов" data-en-aria-label="Ilya Sharonov">
     <div class="hero__stage">
       <div class="fan" data-blur="assets/img/laundry-home-blur.webp" style="--z: 2; --x: 132; --y: 166; --w: 252; --h: 530; --r: -12deg; --mx: -14; --my: 84; --mw: 124; --mh: 262; --mr: -11deg">
         <img src="assets/img/laundry-home.webp" width="720" height="1559" alt="">
@@ -60,15 +68,15 @@
       </picture>
       <img class="hero__edge" src="assets/img/hero-edge.webp" width="1440" height="200" alt="">
       <div class="hero__text">
-        <h1><span>Дизайн</span> <span>портфолио</span></h1>
-        <p>Шаронов Илья, лид продуктового дизайна<br>в&nbsp;«Ренессанс Страхование»</p>
-        <a class="pill" href="https://t.me/jf_off">Написать в&nbsp;Телеграм<svg aria-hidden="true" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10h13M11 5l5 5-5 5"></path></svg></a>
+        <h1><span data-en="Design">Дизайн</span> <span data-en="portfolio">портфолио</span></h1>
+        <p data-en="Ilya Sharonov, product design lead&lt;br&gt;at Renaissance Insurance">Шаронов Илья, лид продуктового дизайна<br>в&nbsp;«Ренессанс Страхование»</p>
+        <a class="pill" href="https://t.me/jf_off"><span data-en="Message me on Telegram">Написать в&nbsp;Телеграм</span><svg aria-hidden="true" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10h13M11 5l5 5-5 5"></path></svg></a>
       </div>
     </div>
   </section>
 
   <section class="works" id="raboty">
-    <h2>Работы</h2>
+    <h2 data-en="Work">Работы</h2>
     <div class="works__grid">
       <a class="card" href="finansapp/">
         <div class="cover" style="--c: #232427">
@@ -80,8 +88,8 @@
         </div>
         <div class="card__info">
           <h3>FinansApp</h3>
-          <p>Личные финансы, которые хранятся только в&nbsp;телефоне</p>
-          <span class="card__more">Смотреть кейс</span>
+          <p data-en="Personal finances that stay on your phone">Личные финансы, которые хранятся только в&nbsp;телефоне</p>
+          <span class="card__more" data-en="View case">Смотреть кейс</span>
         </div>
       </a>
       <a class="card" href="renessans/">
@@ -93,9 +101,9 @@
           </div>
         </div>
         <div class="card__info">
-          <h3>Приложение и&nbsp;кабинет «Ренессанс Страхование»</h3>
-          <p>Полисы, осмотры и&nbsp;статусы обращений в&nbsp;одном месте</p>
-          <span class="card__more">Смотреть кейс</span>
+          <h3 data-en="Renaissance Insurance app and customer portal">Приложение и&nbsp;кабинет «Ренессанс Страхование»</h3>
+          <p data-en="Policies, inspections and claim statuses in one place">Полисы, осмотры и&nbsp;статусы обращений в&nbsp;одном месте</p>
+          <span class="card__more" data-en="View case">Смотреть кейс</span>
         </div>
       </a>
       <a class="card" href="design-system/">
@@ -115,9 +123,9 @@
           </div>
         </div>
         <div class="card__info">
-          <h3>Дизайн-система и&nbsp;конструктор страниц на&nbsp;сайте</h3>
-          <p>Больше 30&nbsp;команд работают на&nbsp;одних компонентах</p>
-          <span class="card__more">Смотреть кейс</span>
+          <h3 data-en="Design system and website page builder">Дизайн-система и&nbsp;конструктор страниц на&nbsp;сайте</h3>
+          <p data-en="More than 30 teams build with the same components">Больше 30&nbsp;команд работают на&nbsp;одних компонентах</p>
+          <span class="card__more" data-en="View case">Смотреть кейс</span>
         </div>
       </a>
       <a class="card" href="laundry/">
@@ -129,9 +137,9 @@
           </div>
         </div>
         <div class="card__info">
-          <h3>Прачечные в&nbsp;Баку</h3>
-          <p>Заказ стирки с&nbsp;курьером, от&nbsp;логотипа до&nbsp;админки</p>
-          <span class="card__more">Смотреть кейс</span>
+          <h3 data-en="Laundries in Baku">Прачечные в&nbsp;Баку</h3>
+          <p data-en="Laundry pickup and delivery, from logo to admin panel">Заказ стирки с&nbsp;курьером, от&nbsp;логотипа до&nbsp;админки</p>
+          <span class="card__more" data-en="View case">Смотреть кейс</span>
         </div>
       </a>
       <a class="card" href="fitness/">
@@ -142,9 +150,9 @@
           </div>
         </div>
         <div class="card__info">
-          <h3>Портал фитнес-клуба</h3>
-          <p>Рабочее место администратора People&nbsp;Club</p>
-          <span class="card__more">Смотреть кейс</span>
+          <h3 data-en="Fitness club portal">Портал фитнес-клуба</h3>
+          <p data-en="Front desk workspace for People Club">Рабочее место администратора People&nbsp;Club</p>
+          <span class="card__more" data-en="View case">Смотреть кейс</span>
         </div>
       </a>
     </div>
@@ -152,9 +160,9 @@
 </main>
 
 <footer class="footer" id="kontakty">
-  <h2>Есть задача? Пишите</h2>
-  <a class="pill" href="https://t.me/jf_off">Телеграм @jf_off<svg aria-hidden="true" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10h13M11 5l5 5-5 5"></path></svg></a>
-  <p>Илья Шаронов, 2026</p>
+  <h2 data-en="Got a project? Write to me">Есть задача? Пишите</h2>
+  <a class="pill" href="https://t.me/jf_off"><span data-en="Telegram @jf_off">Телеграм @jf_off</span><svg aria-hidden="true" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10h13M11 5l5 5-5 5"></path></svg></a>
+  <p data-en="Ilya Sharonov, 2026">Илья Шаронов, 2026</p>
 </footer>
 </body>
 </html>
